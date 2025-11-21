@@ -1,9 +1,7 @@
 
 # Spotify Clone 🎵
+![Gemini_Generated_Image_do2kvydo2kvydo2k](https://github.com/user-attachments/assets/0d50a275-6023-4525-af9d-f8531115e2b8)
 
-<p align="center">
-  <img src="/frontend/public/screenshot-for-readme.png" alt="Demo Screenshot" width="600" />
-</p>
 
 ## Overview
 
