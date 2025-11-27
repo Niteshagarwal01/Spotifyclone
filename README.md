@@ -1,100 +1,43 @@
-<div align="center">
-  <a href="https://github.com/Niteshagarwal01/Spotifyclone">
-    <img src="./frontend/public/spotify-logo.png" alt="Logo" width="200">
-  </a>
 
-  <h1>Spotify Clone</h1>
+# Spotify Clone 🎵
 
-  <p>
-    A modern Spotify clone built with React, TypeScript, Node.js, and Socket.IO, featuring real-time chat, music streaming, admin dashboard, and social features.
-  </p>
+<p align="center">
+  <img src="/frontend/public/screenshot-for-readme.png" alt="Demo Screenshot" width="600" />
+</p>
 
-  <p>
-    <a href="#-features">Features</a> •
-    <a href="#-tech-stack">Tech Stack</a> •
-    <a href="#-quick-start">Quick Start</a> •
-    <a href="#-development">Development</a> •
-    <a href="#-screenshots">Screenshots</a>
-  </p>
-</div>
+## Overview
 
-<br />
+Spotify Clone is a full-stack, real-time music streaming web application inspired by Spotify. It features music playback, album and song management, real-time chat, user activity, and admin analytics.
 
-## 📸 Screenshots
+## Features
 
-<div align="center">
-  <img src="./image.png" alt="Home Page" width="800">
-  <p><em>Home Page</em></p>
-</div>
+- 🎸 Play, pause, next, previous songs
+- 🔈 Volume control with slider
+- 🎧 Admin dashboard for managing albums and songs
+- 💬 Real-time chat between users
+- 👨🏼‍💼 Online/offline user status
+- 👀 See what other users are listening to in real-time
+- 📊 Analytics dashboard for admins
+- � Modern UI with React, TailwindCSS, Zustand, and Radix UI
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="./image.png" alt="Home Screen" width="400">
-      <br /><em>Home Screen</em>
-    </td>
-    <td align="center">
-      <img src="./image-1.png" alt="Chat Feature" width="400">
-      <br /><em>Real-time Chat</em>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="./image-2.png" alt="Admin Dashboard" width="400">
-      <br /><em>Admin Dashboard</em>
-    </td>
-    <td align="center">
-      <img src="./image-3.png" alt="Album Page" width="400">
-      <br /><em>Album View</em>
-    </td>
-  </tr>
-</table>
+## Tech Stack
 
----
-## ✨ Features
+**Frontend:**
+- React + TypeScript + Vite
+- Zustand (state management)
+- Clerk (authentication)
+- TailwindCSS
+- Radix UI
+- Socket.io-client
 
-### Core Functionality
-* **🎵 Music Streaming**: Browse and play songs with a custom audio player.
-* **💿 Album Management**: Explore albums with detailed track listings.
-* **🔍 Search**: Search for songs, albums, and artists in real-time.
-* **📱 Responsive Design**: Optimized for desktop, tablet, and mobile devices.
-* **🎨 Custom Player**: Audio player with playback controls and progress tracking.
-* **👥 Social Features**: Friends activity feed showing what others are listening to.
+**Backend:**
+- Node.js + Express
+- MongoDB + Mongoose
+- Clerk (authentication)
+- Socket.io
+- Cloudinary (media storage)
 
-### Advanced Features
-* **💬 Real-time Chat**: Socket.IO powered messaging system.
-* **⚡ Performance Optimized**: Code splitting, lazy loading, and efficient state management.
-* **🎨 Modern UI**: Tailwind CSS with shadcn/ui components.
-* **🔐 Authentication**: Secure OAuth integration with Clerk.
-* **📊 Admin Dashboard**: Manage songs, albums, and view statistics.
-* **🎯 State Management**: Zustand for lightweight and efficient state handling.
-
-### User Experience
-* **🎪 Smooth Animations**: Framer Motion for transitions and effects.
-* **🎵 Playlist Management**: Create and manage custom playlists.
-* **📋 Activity Feed**: See what friends are listening to in real-time.
-* **⚡ Fast Loading**: Optimized API calls and caching strategies.
-
----
-
-## 🛠️ Tech Stack
-
-| Area | Technology |
-| :--- | :--- |
-| **Frontend** | React 18, TypeScript, Vite |
-| **Styling** | Tailwind CSS, shadcn/ui |
-| **State Management** | Zustand |
-| **Routing** | React Router v6 |
-| **Authentication** | Clerk |
-| **Backend** | Node.js, Express.js |
-| **Database** | MongoDB |
-| **Real-time** | Socket.IO |
-| **File Storage** | Cloudinary |
-| **API** | RESTful API with Express |
-
----
-
-## 📂 File Structure
+## Folder Structure
 
 ```bash
 spotifyclone/
